@@ -1,0 +1,78 @@
+{
+  "version": "1.1.1",
+  "theme": "dark",
+  "model": {
+    "provider": "deepseek",
+    "base_url": "https://api.deepseek.com",
+    "model": "deepseek-flash",
+    "timeout_seconds": 60,
+    "max_output_tokens": 1024,
+    "temperature": 0.8,
+    "supports_temperature": true,
+    "stream": true,
+    "max_retries": 2,
+    "thinking": "disabled",
+    "reasoning_effort": "low"
+  },
+  "style": {
+    "preset": "简洁自然",
+    "nickname": "",
+    "age_range": "18-22",
+    "occupation": "大学生",
+    "hobbies": "",
+    "personality": "直接、自然、不做作",
+    "humor_level": "中",
+    "expression_style": "像平时发微信一样自然，不堆砌修辞",
+    "common_words": "嗯嗯，好，行",
+    "emoji_habit": "很少",
+    "reply_length": "简短",
+    "forbidden_words": "",
+    "extra_notes": ""
+  },
+  "generation": {
+    "candidates": 4,
+    "length": "简短",
+    "emoji_frequency": "偶尔",
+    "humor_level": "中",
+    "tone": "自然",
+    "include_flirty": true,
+    "context_messages": 20
+  },
+  "work_mode": {
+    "mode": "manual",
+    "clipboard_interval_ms": 800
+  },
+  "reminders": {
+    "enabled": true,
+    "dnd_enabled": false,
+    "dnd_start": "23:00",
+    "dnd_end": "07:30",
+    "birthday_lead_days": 1,
+    "festival_enabled": true,
+    "tray_enabled": true
+  },
+  "privacy": {
+    "consent_acknowledged": false,
+    "minimize_sensitive": true
+  },
+  "weixin": {
+    "auto_reply": true,
+    "auto_send": false,
+    "auto_send_style": "自然日常",
+    "auto_send_bring_to_front": true,
+    "auto_send_verify": true,
+    "interval_seconds": 3,
+    "max_auto_per_hour": 6,
+    "min_interval_seconds": 20,
+    "auto_create_contact": true,
+    "follow_chat": true,
+    "skip_groups": true,
+    "notify": true,
+    "ocr_language": "zh-Hans-CN",
+    "monitor_acknowledged": false,
+    "resume_on_start": false
+  },
+  "close_to_tray": true,
+  "window_width": 1440,
+  "window_height": 900
+}
